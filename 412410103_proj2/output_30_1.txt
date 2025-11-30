@@ -1,0 +1,10 @@
+count iteration:  22
+ex time : 0.073519
+count iteration:  22
+ex time : 0.076314
+count iteration:  22
+ex time : 0.071125
+count iteration:  22
+ex time : 0.070143
+count iteration:  22
+ex time : 0.074016
